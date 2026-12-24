@@ -1,0 +1,45 @@
+company_id,company_name,broad_sector,pe_ratio,sector_pe_median,ev_ebitda,ev_ebitda_flag,valuation_badge,rationale
+ABB,Abbott India Ltd,Industrials,75.58,47.155,12.63,,Caution,P/E 75.6 vs sector median 47.2 -> Caution
+BAJAJFINSV,Bajaj Finserv Ltd,Financials,15.07,34.24,39.72,Rich EV,Discount,P/E 15.1 vs sector median 34.2 -> Discount; EV/EBITDA rich vs sector
+BAJFINANCE,Bajaj Finance Ltd,Financials,69.2,34.24,15.96,,Caution,P/E 69.2 vs sector median 34.2 -> Caution
+BANKBARODA,Bank of Baroda,Financials,16.89,34.24,24.7,,Discount,P/E 16.9 vs sector median 34.2 -> Discount
+BEL,Bharat Electronics Ltd,Industrials,17.89,47.155,23.14,,Discount,P/E 17.9 vs sector median 47.2 -> Discount
+BHEL,Bharat Heavy Electricals Limited,Industrials,29.8,47.155,21.59,,Discount,P/E 29.8 vs sector median 47.2 -> Discount
+BOSCHLTD,Bosch Ltd,Consumer Discretionary,58.43,38.005,16.07,,Caution,P/E 58.4 vs sector median 38.0 -> Caution
+BPCL,Bharat Petroleum Corporation Ltd,Energy,68.15,44.915,26.59,,Caution,P/E 68.2 vs sector median 44.9 -> Caution
+CHOLAFIN,Cholamandalam Investment & Finance Company Ltd,Financials,16.79,34.24,13.52,,Discount,P/E 16.8 vs sector median 34.2 -> Discount
+COALINDIA,Coal India Ltd,Materials,34.27,55.62,25.15,,Discount,P/E 34.3 vs sector median 55.6 -> Discount
+DMART,Avenue Supermarts Ltd,Consumer Discretionary,72.53,38.005,36.84,Rich EV,Caution,P/E 72.5 vs sector median 38.0 -> Caution; EV/EBITDA rich vs sector
+DRREDDY,Dr Reddys Laboratories Ltd,Healthcare,11.73,47.06,14.56,,Discount,P/E 11.7 vs sector median 47.1 -> Discount
+EICHERMOT,Eicher Motors Ltd,Consumer Discretionary,15.62,38.005,19.29,,Discount,P/E 15.6 vs sector median 38.0 -> Discount
+GAIL,GAIL (India) Ltd,Energy,25.84,44.915,33.07,Rich EV,Discount,P/E 25.8 vs sector median 44.9 -> Discount; EV/EBITDA rich vs sector
+GODREJCP,Godrej Consumer Products Ltd,Consumer Staples,33.59,50.95,23.55,Rich EV,Discount,P/E 33.6 vs sector median 51.0 -> Discount; EV/EBITDA rich vs sector
+GRASIM,Grasim Industries Ltd,Industrials,79.35,47.155,15.23,,Caution,P/E 79.3 vs sector median 47.2 -> Caution
+HAL,Hindustan Aeronautics Ltd,Industrials,71.89,47.155,8.76,,Caution,P/E 71.9 vs sector median 47.2 -> Caution
+HINDUNILVR,Hindustan Unilever Ltd,Consumer Staples,34.51,50.95,7.52,,Discount,P/E 34.5 vs sector median 51.0 -> Discount
+ICICIPRULI,ICICI Prudential Life Insurance Company Ltd,Financials,20.83,34.24,22.57,,Discount,P/E 20.8 vs sector median 34.2 -> Discount
+INDIGO,Interglobe Aviation Ltd,Consumer Discretionary,76.23,38.005,24.64,,Caution,P/E 76.2 vs sector median 38.0 -> Caution
+INDUSINDBK,IndusInd Bank Ltd,Financials,8.99,34.24,28.79,Rich EV,Discount,P/E 9.0 vs sector median 34.2 -> Discount; EV/EBITDA rich vs sector
+INFY,Infosys Ltd,Information Technology,35.99,63.63,36.7,Rich EV,Discount,P/E 36.0 vs sector median 63.6 -> Discount; EV/EBITDA rich vs sector
+IOC,Indian Oil Corporation,Energy,28.61,44.915,33.71,Rich EV,Discount,P/E 28.6 vs sector median 44.9 -> Discount; EV/EBITDA rich vs sector
+IRCTC,Indian Railway Catering & Tourism Corporation Ltd,Consumer Discretionary,60.44,38.005,32.47,Rich EV,Caution,P/E 60.4 vs sector median 38.0 -> Caution; EV/EBITDA rich vs sector
+IRFC,Indian Railway Finance Corporation Ltd,Financials,9.81,34.24,16.66,,Discount,P/E 9.8 vs sector median 34.2 -> Discount
+JSWENERGY,JSW Energy Ltd,Energy,24.79,44.915,35.95,Rich EV,Discount,P/E 24.8 vs sector median 44.9 -> Discount; EV/EBITDA rich vs sector
+LT,Larsen & Toubro Ltd,Industrials,30.8,47.155,16.63,,Discount,P/E 30.8 vs sector median 47.2 -> Discount
+M&M,Mahindra & Mahindra Ltd,Consumer Discretionary,14.22,38.005,29.08,,Discount,P/E 14.2 vs sector median 38.0 -> Discount
+MARUTI,Maruti Suzuki India Ltd,Consumer Discretionary,20.78,38.005,29.97,,Discount,P/E 20.8 vs sector median 38.0 -> Discount
+MOTHERSON,Samvardhana Motherson International Ltd,Consumer Discretionary,9.54,38.005,33.39,Rich EV,Discount,P/E 9.5 vs sector median 38.0 -> Discount; EV/EBITDA rich vs sector
+NAUKRI,Info Edge (India) Ltd,Communication Services,32.88,48.33,11.87,,Discount,P/E 32.9 vs sector median 48.3 -> Discount
+NHPC,NHPC Ltd,Energy,71.17,44.915,18.26,,Caution,P/E 71.2 vs sector median 44.9 -> Caution
+NTPC,NTPC Ltd,Energy,30.8,44.915,37.12,Rich EV,Discount,P/E 30.8 vs sector median 44.9 -> Discount; EV/EBITDA rich vs sector
+ONGC,Oil & Natural Gas Corpn Ltd,Energy,18.15,44.915,11.72,,Discount,P/E 18.1 vs sector median 44.9 -> Discount
+PIDILITIND,Pidilite Industries Ltd,Materials,36.12,55.62,5.36,,Discount,P/E 36.1 vs sector median 55.6 -> Discount
+PNB,Punjab National Bank,Financials,19.29,34.24,23.64,,Discount,P/E 19.3 vs sector median 34.2 -> Discount
+SBILIFE,SBI Life Insurance Company Ltd,Financials,69.98,34.24,31.04,Rich EV,Caution,P/E 70.0 vs sector median 34.2 -> Caution; EV/EBITDA rich vs sector
+SBIN,State Bank of India,Financials,54.93,34.24,21.53,,Caution,P/E 54.9 vs sector median 34.2 -> Caution
+SHREECEM,Shree Cement Ltd,Materials,25.87,55.62,26.58,,Discount,P/E 25.9 vs sector median 55.6 -> Discount
+SHRIRAMFIN,Shriram Finance Ltd,Financials,68.53,34.24,28.82,Rich EV,Caution,P/E 68.5 vs sector median 34.2 -> Caution; EV/EBITDA rich vs sector
+TATAMOTORS,Tata Motors Ltd,Consumer Discretionary,67.07,38.005,15.35,,Caution,P/E 67.1 vs sector median 38.0 -> Caution
+TATAPOWER,Tata Power Company Ltd,Energy,14.5,44.915,12.02,,Discount,P/E 14.5 vs sector median 44.9 -> Discount
+TITAN,Titan Company Ltd,Consumer Discretionary,10.13,38.005,21.0,,Discount,P/E 10.1 vs sector median 38.0 -> Discount
+TRENT,Trent Ltd,Consumer Discretionary,8.65,38.005,34.65,Rich EV,Discount,P/E 8.7 vs sector median 38.0 -> Discount; EV/EBITDA rich vs sector

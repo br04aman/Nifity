@@ -1,0 +1,15 @@
+[server]
+headless = true
+
+# Disable anonymous usage stats. This also avoids Streamlit writing a machine
+# id to ~/.streamlit (which fails on locked-down Windows profiles).
+[browser]
+gatherUsageStats = false
+
+# Brand palette shared with the PDF reports (navy + maroon).
+[theme]
+primaryColor = "#8F1118"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F6FB"
+textColor = "#1F2A44"
+font = "sans serif"

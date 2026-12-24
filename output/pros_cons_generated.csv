@@ -1,0 +1,693 @@
+company_id,type,rule_triggered,text,confidence_pct,sentiment
+ABB,pro,P01,"Return on equity of 32.5% signals strong shareholder returns, comfortably above the 20% benchmark.",78.7,1.0
+ABB,pro,P02,"Return on capital employed of 36.5% shows efficient use of capital, above the 20% threshold.",84.8,1.0
+ABB,pro,P06,"Profit after tax has compounded at 21.7% over five years, reflecting strong earnings momentum.",70.0,1.0
+ABB,pro,P07,"Net profit margin of 20.5% indicates a high-quality, profitable business model.",71.1,1.0
+ABB,pro,P08,Operating profit margin of 24.8% points to strong pricing power and cost efficiency.,67.3,1.0
+ABB,pro,P09,"Cash flow from operations is 5.03x net profit, signalling high-quality, cash-backed earnings.",100.0,0.333
+ABB,pro,P11,Interest coverage of 141.8x offers a comfortable cushion to service debt obligations.,100.0,0.0
+ABB,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",80.5,0.0
+ABB,con,F-CON,Relative weakness: 5-year revenue CAGR of 9.7% trails the universe median of 11.8%.,62.1,-1.0
+ADANIENSOL,pro,P05,"Revenue has grown at a 17.9% CAGR over the last five years, outpacing nominal economic growth.",64.3,1.0
+ADANIENSOL,pro,P06,"Profit after tax has compounded at 16.4% over five years, reflecting strong earnings momentum.",62.1,1.0
+ADANIENSOL,pro,P08,Operating profit margin of 34.4% points to strong pricing power and cost efficiency.,81.6,1.0
+ADANIENSOL,pro,P09,"Cash flow from operations is 5.05x net profit, signalling high-quality, cash-backed earnings.",100.0,0.333
+ADANIENSOL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",67.2,0.0
+ADANIENSOL,con,C02,"Return on capital employed of 7.9% is below the 10% mark, suggesting modest capital productivity.",63.1,-1.0
+ADANIENSOL,con,C03,"Debt-to-equity of 2.93 is elevated, raising balance-sheet risk for a non-financial business.",69.3,-1.0
+ADANIENT,pro,P05,"Revenue has grown at a 19.0% CAGR over the last five years, outpacing nominal economic growth.",66.0,1.0
+ADANIENT,pro,P06,"Profit after tax has compounded at 45.8% over five years, reflecting strong earnings momentum.",100.0,1.0
+ADANIENT,pro,P09,"Cash flow from operations is 3.09x net profit, signalling high-quality, cash-backed earnings.",91.4,0.333
+ADANIENT,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",63.5,0.0
+ADANIENT,con,C02,"Return on capital employed of 8.0% is below the 10% mark, suggesting modest capital productivity.",63.0,-1.0
+ADANIENT,con,C04,"Free cash flow was negative at Rs.8,455 crore in the latest year, straining internal funding.",100.0,-1.0
+ADANIGREEN,pro,P05,"Revenue has grown at a 35.0% CAGR over the last five years, outpacing nominal economic growth.",90.0,1.0
+ADANIGREEN,pro,P08,Operating profit margin of 79.4% points to strong pricing power and cost efficiency.,100.0,1.0
+ADANIGREEN,pro,P09,"Cash flow from operations is 6.12x net profit, signalling high-quality, cash-backed earnings.",100.0,0.333
+ADANIGREEN,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",73.7,0.0
+ADANIGREEN,con,C02,"Return on capital employed of 7.2% is below the 10% mark, suggesting modest capital productivity.",64.1,-1.0
+ADANIGREEN,con,C03,"Debt-to-equity of 6.60 is elevated, raising balance-sheet risk for a non-financial business.",100.0,-1.0
+ADANIGREEN,con,C04,"Free cash flow was negative at Rs.13,347 crore in the latest year, straining internal funding.",100.0,-1.0
+ADANIGREEN,con,C11,"Interest coverage of 1.7x is low, exposing the company to refinancing and rate risk.",61.4,-1.0
+ADANIPORTS,pro,P05,"Revenue has grown at a 19.6% CAGR over the last five years, outpacing nominal economic growth.",66.9,1.0
+ADANIPORTS,pro,P07,"Net profit margin of 30.3% indicates a high-quality, profitable business model.",90.7,1.0
+ADANIPORTS,pro,P08,Operating profit margin of 58.4% points to strong pricing power and cost efficiency.,100.0,1.0
+ADANIPORTS,pro,P09,"Cash flow from operations is 1.85x net profit, signalling high-quality, cash-backed earnings.",72.8,0.333
+ADANIPORTS,pro,P10,A durable 18.7% ten-year revenue CAGR demonstrates a long track record of growth.,77.3,1.0
+ADANIPORTS,pro,P11,Interest coverage of 5.9x offers a comfortable cushion to service debt obligations.,62.8,0.0
+ADANIPORTS,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",90.3,0.0
+ADANIPORTS,con,F-CON,Relative weakness: return on capital employed of 11.4% trails the universe median of 13.8%.,62.3,-1.0
+ADANIPOWER,pro,P01,"Return on equity of 48.3% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+ADANIPOWER,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+ADANIPOWER,pro,P05,"Revenue has grown at a 16.1% CAGR over the last five years, outpacing nominal economic growth.",61.6,1.0
+ADANIPOWER,pro,P07,"Net profit margin of 41.4% indicates a high-quality, profitable business model.",100.0,1.0
+ADANIPOWER,pro,P08,Operating profit margin of 36.2% points to strong pricing power and cost efficiency.,84.3,1.0
+ADANIPOWER,pro,P10,A durable 12.6% ten-year revenue CAGR demonstrates a long track record of growth.,65.3,1.0
+ADANIPOWER,pro,P11,Interest coverage of 8.3x offers a comfortable cushion to service debt obligations.,69.9,0.0
+ADANIPOWER,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",100.0,0.0
+ADANIPOWER,con,F-CON,Relative soft spot: 5-year revenue CAGR of 16.1% is the company's narrowest margin over the universe median of 11.8%.,60.0,-1.0
+AMBUJACEM,pro,P06,"Profit after tax has compounded at 19.5% over five years, reflecting strong earnings momentum.",66.7,1.0
+AMBUJACEM,pro,P09,"Cash flow from operations is 1.19x net profit, signalling high-quality, cash-backed earnings.",62.9,0.333
+AMBUJACEM,pro,P10,A durable 13.0% ten-year revenue CAGR demonstrates a long track record of growth.,66.0,1.0
+AMBUJACEM,pro,P11,Interest coverage of 28.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+AMBUJACEM,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",74.3,0.0
+AMBUJACEM,con,C04,"Free cash flow was negative at Rs.3,295 crore in the latest year, straining internal funding.",100.0,-1.0
+APOLLOHOSP,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",66.5,0.0
+APOLLOHOSP,pro,P06,"Profit after tax has compounded at 36.1% over five years, reflecting strong earnings momentum.",91.7,1.0
+APOLLOHOSP,pro,P09,"Cash flow from operations is 2.05x net profit, signalling high-quality, cash-backed earnings.",75.8,0.333
+APOLLOHOSP,pro,P10,A durable 15.9% ten-year revenue CAGR demonstrates a long track record of growth.,71.8,1.0
+APOLLOHOSP,pro,P11,Interest coverage of 5.6x offers a comfortable cushion to service debt obligations.,61.7,0.0
+APOLLOHOSP,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",64.9,0.0
+APOLLOHOSP,con,F-CON,Relative weakness: operating profit margin of 12.6% trails the universe median of 25.8%.,73.3,-1.0
+ASIANPAINT,pro,P01,"Return on equity of 29.7% signals strong shareholder returns, comfortably above the 20% benchmark.",74.5,1.0
+ASIANPAINT,pro,P02,"Return on capital employed of 31.8% shows efficient use of capital, above the 20% threshold.",77.6,1.0
+ASIANPAINT,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",85.6,0.0
+ASIANPAINT,pro,P06,"Profit after tax has compounded at 20.3% over five years, reflecting strong earnings momentum.",67.9,1.0
+ASIANPAINT,pro,P07,"Net profit margin of 15.7% indicates a high-quality, profitable business model.",61.3,1.0
+ASIANPAINT,pro,P08,Operating profit margin of 21.4% points to strong pricing power and cost efficiency.,62.1,1.0
+ASIANPAINT,pro,P09,"Cash flow from operations is 1.10x net profit, signalling high-quality, cash-backed earnings.",61.5,0.333
+ASIANPAINT,pro,P10,A durable 11.3% ten-year revenue CAGR demonstrates a long track record of growth.,62.5,1.0
+ASIANPAINT,pro,P11,Interest coverage of 41.0x offers a comfortable cushion to service debt obligations.,100.0,0.0
+ASIANPAINT,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",75.7,0.0
+ASIANPAINT,con,F-CON,Relative weakness: operating profit margin of 21.4% trails the universe median of 25.8%.,64.5,-1.0
+ATGL,pro,P05,"Revenue has grown at a 21.1% CAGR over the last five years, outpacing nominal economic growth.",69.1,1.0
+ATGL,pro,P06,"Profit after tax has compounded at 23.9% over five years, reflecting strong earnings momentum.",73.3,1.0
+ATGL,pro,P08,Operating profit margin of 24.7% points to strong pricing power and cost efficiency.,67.0,1.0
+ATGL,pro,P11,Interest coverage of 10.5x offers a comfortable cushion to service debt obligations.,76.5,0.0
+ATGL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",74.9,0.0
+ATGL,con,F-CON,Relative weakness: operating profit margin of 24.7% trails the universe median of 25.8%.,61.2,-1.0
+AXISBANK,pro,P06,"Profit after tax has compounded at 39.7% over five years, reflecting strong earnings momentum.",97.0,1.0
+AXISBANK,pro,P07,"Net profit margin of 22.7% indicates a high-quality, profitable business model.",75.5,1.0
+AXISBANK,pro,P08,Operating profit margin of 34.7% points to strong pricing power and cost efficiency.,82.0,1.0
+AXISBANK,pro,P10,A durable 13.6% ten-year revenue CAGR demonstrates a long track record of growth.,67.1,1.0
+AXISBANK,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",82.7,0.0
+AXISBANK,con,C02,"Return on capital employed of 2.5% is below the 10% mark, suggesting modest capital productivity.",71.2,-1.0
+AXISBANK,con,C04,"Free cash flow was negative at Rs.14,556 crore in the latest year, straining internal funding.",100.0,-1.0
+AXISBANK,con,C10,"Cash flow from operations is only -0.22x net profit, suggesting earnings may be supported by accruals rather than cash.",88.9,-1.0
+BAJAJ-AUTO,pro,P01,"Return on equity of 26.6% signals strong shareholder returns, comfortably above the 20% benchmark.",69.9,1.0
+BAJAJ-AUTO,pro,P02,"Return on capital employed of 27.2% shows efficient use of capital, above the 20% threshold.",70.8,1.0
+BAJAJ-AUTO,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+BAJAJ-AUTO,pro,P07,"Net profit margin of 17.2% indicates a high-quality, profitable business model.",64.4,1.0
+BAJAJ-AUTO,pro,P11,Interest coverage of 174.4x offers a comfortable cushion to service debt obligations.,100.0,0.0
+BAJAJ-AUTO,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",77.2,0.0
+BAJAJ-AUTO,con,F-CON,Relative weakness: 5-year PAT CAGR of 9.4% trails the universe median of 16.4%.,67.1,-1.0
+BAJAJFINSV,pro,P01,"Return on equity of 25.9% signals strong shareholder returns, comfortably above the 20% benchmark.",68.8,1.0
+BAJAJFINSV,pro,P05,"Revenue has grown at a 21.0% CAGR over the last five years, outpacing nominal economic growth.",69.0,1.0
+BAJAJFINSV,pro,P06,"Profit after tax has compounded at 23.7% over five years, reflecting strong earnings momentum.",73.1,1.0
+BAJAJFINSV,pro,P08,Operating profit margin of 37.0% points to strong pricing power and cost efficiency.,85.6,1.0
+BAJAJFINSV,pro,P10,A durable 33.8% ten-year revenue CAGR demonstrates a long track record of growth.,100.0,1.0
+BAJAJFINSV,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",74.1,0.0
+BAJAJFINSV,con,C04,"Free cash flow was negative at Rs.79,634 crore in the latest year, straining internal funding.",100.0,-1.0
+BAJAJFINSV,con,C05,"Free cash flow has been negative for three consecutive years, indicating sustained cash burn.",75.0,-1.0
+BAJAJFINSV,con,C10,"Cash flow from operations is only -4.40x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+BAJAJHLDNG,pro,P05,"Revenue has grown at a 31.6% CAGR over the last five years, outpacing nominal economic growth.",84.9,1.0
+BAJAJHLDNG,pro,P06,"Profit after tax has compounded at 19.3% over five years, reflecting strong earnings momentum.",66.4,1.0
+BAJAJHLDNG,pro,P07,"Net profit margin of 432.7% indicates a high-quality, profitable business model.",100.0,1.0
+BAJAJHLDNG,pro,P08,Operating profit margin of 91.8% points to strong pricing power and cost efficiency.,100.0,1.0
+BAJAJHLDNG,pro,P10,A durable 14.9% ten-year revenue CAGR demonstrates a long track record of growth.,69.9,1.0
+BAJAJHLDNG,pro,P11,Interest coverage of 3764.5x offers a comfortable cushion to service debt obligations.,100.0,0.0
+BAJAJHLDNG,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",100.0,0.0
+BAJAJHLDNG,con,C02,"Return on capital employed of 2.8% is below the 10% mark, suggesting modest capital productivity.",70.8,-1.0
+BAJAJHLDNG,con,C10,"Cash flow from operations is only 0.26x net profit, suggesting earnings may be supported by accruals rather than cash.",69.5,-1.0
+BAJFINANCE,pro,P05,"Revenue has grown at a 24.4% CAGR over the last five years, outpacing nominal economic growth.",74.0,1.0
+BAJFINANCE,pro,P06,"Profit after tax has compounded at 29.3% over five years, reflecting strong earnings momentum.",81.5,1.0
+BAJFINANCE,pro,P07,"Net profit margin of 26.3% indicates a high-quality, profitable business model.",82.6,1.0
+BAJFINANCE,pro,P08,Operating profit margin of 29.3% points to strong pricing power and cost efficiency.,73.9,1.0
+BAJFINANCE,pro,P11,Interest coverage of 2689.2x offers a comfortable cushion to service debt obligations.,100.0,0.0
+BAJFINANCE,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",86.3,0.0
+BAJFINANCE,con,C02,"Return on capital employed of 4.2% is below the 10% mark, suggesting modest capital productivity.",68.8,-1.0
+BAJFINANCE,con,C04,"Free cash flow was negative at Rs.79,931 crore in the latest year, straining internal funding.",100.0,-1.0
+BAJFINANCE,con,C05,"Free cash flow has been negative for three consecutive years, indicating sustained cash burn.",75.0,-1.0
+BAJFINANCE,con,C10,"Cash flow from operations is only -5.03x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+BANKBARODA,pro,P05,"Revenue has grown at a 17.5% CAGR over the last five years, outpacing nominal economic growth.",63.7,1.0
+BANKBARODA,pro,P06,"Profit after tax has compounded at 74.5% over five years, reflecting strong earnings momentum.",100.0,1.0
+BANKBARODA,pro,P07,"Net profit margin of 15.9% indicates a high-quality, profitable business model.",61.9,1.0
+BANKBARODA,pro,P08,Operating profit margin of 37.5% points to strong pricing power and cost efficiency.,86.2,1.0
+BANKBARODA,pro,P10,A durable 11.3% ten-year revenue CAGR demonstrates a long track record of growth.,62.7,1.0
+BANKBARODA,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",75.9,0.0
+BANKBARODA,con,C02,"Return on capital employed of 2.7% is below the 10% mark, suggesting modest capital productivity.",70.9,-1.0
+BANKBARODA,con,C04,"Free cash flow was negative at Rs.7,559 crore in the latest year, straining internal funding.",100.0,-1.0
+BANKBARODA,con,C10,"Cash flow from operations is only -0.33x net profit, suggesting earnings may be supported by accruals rather than cash.",93.3,-1.0
+BEL,pro,P01,"Return on equity of 4744.0% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+BEL,pro,P02,"Return on capital employed of 3628.3% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+BEL,pro,P06,"Profit after tax has compounded at 16.1% over five years, reflecting strong earnings momentum.",61.7,1.0
+BEL,pro,P07,"Net profit margin of 19.7% indicates a high-quality, profitable business model.",69.3,1.0
+BEL,pro,P08,Operating profit margin of 24.9% points to strong pricing power and cost efficiency.,67.4,1.0
+BEL,pro,P09,"Cash flow from operations is 1.17x net profit, signalling high-quality, cash-backed earnings.",62.5,0.333
+BEL,pro,P10,A durable 12.0% ten-year revenue CAGR demonstrates a long track record of growth.,64.0,1.0
+BEL,pro,P11,Interest coverage of 476.8x offers a comfortable cushion to service debt obligations.,100.0,0.0
+BEL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",79.7,0.0
+BEL,con,C04,"Free cash flow was negative at Rs.1,265 crore in the latest year, straining internal funding.",85.3,-1.0
+BHARTIARTL,pro,P06,"Profit after tax has compounded at 38.4% over five years, reflecting strong earnings momentum.",95.0,1.0
+BHARTIARTL,pro,P08,Operating profit margin of 52.2% points to strong pricing power and cost efficiency.,100.0,1.0
+BHARTIARTL,pro,P09,"Cash flow from operations is 9.22x net profit, signalling high-quality, cash-backed earnings.",100.0,0.333
+BHARTIARTL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",65.7,0.0
+BHARTIARTL,con,C03,"Debt-to-equity of 2.61 is elevated, raising balance-sheet risk for a non-financial business.",66.1,-1.0
+BHEL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",61.2,0.0
+BHEL,con,C01,"Return on equity of 1.2% is weak, falling below the 8% comfort threshold.",70.3,-1.0
+BHEL,con,C02,"Return on capital employed of 1.4% is below the 10% mark, suggesting modest capital productivity.",72.9,-1.0
+BHEL,con,C04,"Free cash flow was negative at Rs.2,382 crore in the latest year, straining internal funding.",100.0,-1.0
+BHEL,con,C06,"Revenue has contracted at a -4.7% CAGR over the last five years, signalling weak demand.",64.7,-1.0
+BHEL,con,C07,"Profit after tax has declined at a -22.4% CAGR over five years, reflecting earnings pressure.",82.4,-1.0
+BHEL,con,C08,"Net profit margin of 1.2% is thin, leaving little buffer for cost shocks.",65.5,0.0
+BHEL,con,C09,"Operating profit margin of 3.0% is low, signalling limited operating leverage.",75.1,-1.0
+BHEL,con,C10,"Cash flow from operations is only -13.17x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+BHEL,con,C11,"Interest coverage of 1.6x is low, exposing the company to refinancing and rate risk.",62.0,-1.0
+BOSCHLTD,pro,P01,"Return on equity of 20.6% signals strong shareholder returns, comfortably above the 20% benchmark.",61.0,1.0
+BOSCHLTD,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",68.2,0.0
+BOSCHLTD,pro,P11,Interest coverage of 71.8x offers a comfortable cushion to service debt obligations.,100.0,0.0
+BOSCHLTD,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",74.9,0.0
+BOSCHLTD,con,F-CON,Relative weakness: operating profit margin of 12.5% trails the universe median of 25.8%.,73.3,-1.0
+BPCL,pro,P01,"Return on equity of 35.5% signals strong shareholder returns, comfortably above the 20% benchmark.",83.3,1.0
+BPCL,pro,P02,"Return on capital employed of 28.6% shows efficient use of capital, above the 20% threshold.",73.0,1.0
+BPCL,pro,P06,"Profit after tax has compounded at 25.8% over five years, reflecting strong earnings momentum.",76.2,1.0
+BPCL,pro,P09,"Cash flow from operations is 1.34x net profit, signalling high-quality, cash-backed earnings.",65.1,0.333
+BPCL,pro,P11,Interest coverage of 11.4x offers a comfortable cushion to service debt obligations.,79.1,0.0
+BPCL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",66.0,0.0
+BPCL,con,F-CON,Relative weakness: operating profit margin of 9.8% trails the universe median of 25.8%.,75.0,-1.0
+BRITANNIA,pro,P01,"Return on equity of 54.1% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+BRITANNIA,pro,P02,"Return on capital employed of 47.7% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+BRITANNIA,pro,P09,"Cash flow from operations is 1.21x net profit, signalling high-quality, cash-backed earnings.",63.1,0.333
+BRITANNIA,pro,P11,Interest coverage of 20.6x offers a comfortable cushion to service debt obligations.,100.0,0.0
+BRITANNIA,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",72.7,0.0
+BRITANNIA,con,F-CON,Relative weakness: operating profit margin of 18.9% trails the universe median of 25.8%.,66.9,-1.0
+CANBK,pro,P05,"Revenue has grown at a 18.2% CAGR over the last five years, outpacing nominal economic growth.",64.8,1.0
+CANBK,pro,P06,"Profit after tax has compounded at 85.8% over five years, reflecting strong earnings momentum.",100.0,1.0
+CANBK,pro,P08,Operating profit margin of 41.8% points to strong pricing power and cost efficiency.,92.6,1.0
+CANBK,pro,P10,A durable 10.8% ten-year revenue CAGR demonstrates a long track record of growth.,61.6,1.0
+CANBK,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",73.9,0.0
+CANBK,con,C02,"Return on capital employed of 3.1% is below the 10% mark, suggesting modest capital productivity.",70.4,-1.0
+CHOLAFIN,pro,P05,"Revenue has grown at a 21.9% CAGR over the last five years, outpacing nominal economic growth.",70.4,1.0
+CHOLAFIN,pro,P06,"Profit after tax has compounded at 23.4% over five years, reflecting strong earnings momentum.",72.5,1.0
+CHOLAFIN,pro,P07,"Net profit margin of 17.8% indicates a high-quality, profitable business model.",65.7,1.0
+CHOLAFIN,pro,P08,Operating profit margin of 28.1% points to strong pricing power and cost efficiency.,72.2,1.0
+CHOLAFIN,pro,P10,A durable 19.3% ten-year revenue CAGR demonstrates a long track record of growth.,78.6,1.0
+CHOLAFIN,pro,P11,Interest coverage of 21.2x offers a comfortable cushion to service debt obligations.,100.0,0.0
+CHOLAFIN,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",77.8,0.0
+CHOLAFIN,con,C02,"Return on capital employed of 3.4% is below the 10% mark, suggesting modest capital productivity.",69.9,-1.0
+CHOLAFIN,con,C04,"Free cash flow was negative at Rs.38,538 crore in the latest year, straining internal funding.",100.0,-1.0
+CHOLAFIN,con,C05,"Free cash flow has been negative for three consecutive years, indicating sustained cash burn.",75.0,-1.0
+CHOLAFIN,con,C10,"Cash flow from operations is only -10.43x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+CIPLA,pro,P02,"Return on capital employed of 67.6% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+CIPLA,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",76.1,0.0
+CIPLA,pro,P06,"Profit after tax has compounded at 22.7% over five years, reflecting strong earnings momentum.",71.6,1.0
+CIPLA,pro,P07,"Net profit margin of 16.1% indicates a high-quality, profitable business model.",62.2,1.0
+CIPLA,pro,P08,Operating profit margin of 75.6% points to strong pricing power and cost efficiency.,100.0,1.0
+CIPLA,pro,P11,Interest coverage of 35.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+CIPLA,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",76.1,0.0
+CIPLA,con,F-CON,Relative weakness: 5-year revenue CAGR of 9.5% trails the universe median of 11.8%.,62.3,-1.0
+COALINDIA,pro,P01,"Return on equity of 45.2% signals strong shareholder returns, comfortably above the 20% benchmark.",97.8,1.0
+COALINDIA,pro,P02,"Return on capital employed of 98.2% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+COALINDIA,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+COALINDIA,pro,P06,"Profit after tax has compounded at 16.4% over five years, reflecting strong earnings momentum.",62.1,1.0
+COALINDIA,pro,P07,"Net profit margin of 26.3% indicates a high-quality, profitable business model.",82.5,1.0
+COALINDIA,pro,P08,Operating profit margin of 66.3% points to strong pricing power and cost efficiency.,100.0,1.0
+COALINDIA,pro,P11,Interest coverage of 11.2x offers a comfortable cushion to service debt obligations.,78.7,0.0
+COALINDIA,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",86.3,0.0
+COALINDIA,con,C10,"Cash flow from operations is only 0.48x net profit, suggesting earnings may be supported by accruals rather than cash.",60.6,-1.0
+DABUR,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",68.6,0.0
+DABUR,pro,P09,"Cash flow from operations is 1.11x net profit, signalling high-quality, cash-backed earnings.",61.7,0.333
+DABUR,pro,P11,Interest coverage of 23.2x offers a comfortable cushion to service debt obligations.,100.0,0.0
+DABUR,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",74.6,0.0
+DABUR,con,F-CON,Relative weakness: 5-year PAT CAGR of 4.6% trails the universe median of 16.4%.,71.8,-1.0
+DIVISLAB,pro,P07,"Net profit margin of 20.4% indicates a high-quality, profitable business model.",70.8,1.0
+DIVISLAB,pro,P08,Operating profit margin of 28.2% points to strong pricing power and cost efficiency.,72.3,1.0
+DIVISLAB,pro,P10,A durable 12.0% ten-year revenue CAGR demonstrates a long track record of growth.,63.9,1.0
+DIVISLAB,pro,P11,Interest coverage of 636.2x offers a comfortable cushion to service debt obligations.,100.0,0.0
+DIVISLAB,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",80.4,0.0
+DIVISLAB,con,F-CON,Relative weakness: 5-year PAT CAGR of 3.4% trails the universe median of 16.4%.,73.0,-1.0
+DLF,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",89.0,0.0
+DLF,pro,P06,"Profit after tax has compounded at 15.7% over five years, reflecting strong earnings momentum.",61.0,1.0
+DLF,pro,P07,"Net profit margin of 42.4% indicates a high-quality, profitable business model.",100.0,1.0
+DLF,pro,P08,Operating profit margin of 33.0% points to strong pricing power and cost efficiency.,79.6,1.0
+DLF,pro,P11,Interest coverage of 7.5x offers a comfortable cushion to service debt obligations.,67.4,0.0
+DLF,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",100.0,0.0
+DLF,con,C01,"Return on equity of 6.9% is weak, falling below the 8% comfort threshold.",61.6,-1.0
+DLF,con,C02,"Return on capital employed of 4.5% is below the 10% mark, suggesting modest capital productivity.",68.3,-1.0
+DLF,con,C06,"Revenue has contracted at a -5.1% CAGR over the last five years, signalling weak demand.",65.1,-1.0
+DMART,pro,P05,"Revenue has grown at a 20.5% CAGR over the last five years, outpacing nominal economic growth.",68.2,1.0
+DMART,pro,P06,"Profit after tax has compounded at 23.0% over five years, reflecting strong earnings momentum.",72.0,1.0
+DMART,pro,P09,"Cash flow from operations is 1.08x net profit, signalling high-quality, cash-backed earnings.",61.2,0.333
+DMART,pro,P10,A durable 26.9% ten-year revenue CAGR demonstrates a long track record of growth.,93.8,1.0
+DMART,pro,P11,Interest coverage of 73.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+DMART,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",65.0,0.0
+DMART,con,F-CON,Relative weakness: operating profit margin of 8.1% trails the universe median of 25.8%.,75.0,-1.0
+DRREDDY,pro,P02,"Return on capital employed of 21.4% shows efficient use of capital, above the 20% threshold.",62.0,1.0
+DRREDDY,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",72.7,0.0
+DRREDDY,pro,P06,"Profit after tax has compounded at 23.4% over five years, reflecting strong earnings momentum.",72.6,1.0
+DRREDDY,pro,P07,"Net profit margin of 19.9% indicates a high-quality, profitable business model.",69.8,1.0
+DRREDDY,pro,P08,Operating profit margin of 28.3% points to strong pricing power and cost efficiency.,72.5,1.0
+DRREDDY,pro,P11,Interest coverage of 51.7x offers a comfortable cushion to service debt obligations.,100.0,0.0
+DRREDDY,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",79.9,0.0
+DRREDDY,con,F-CON,Relative soft spot: 5-year revenue CAGR of 12.6% is the company's narrowest margin over the universe median of 11.8%.,60.0,-1.0
+EICHERMOT,pro,P01,"Return on equity of 22.2% signals strong shareholder returns, comfortably above the 20% benchmark.",63.3,1.0
+EICHERMOT,pro,P02,"Return on capital employed of 20.2% shows efficient use of capital, above the 20% threshold.",60.3,1.0
+EICHERMOT,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",64.2,0.0
+EICHERMOT,pro,P07,"Net profit margin of 24.2% indicates a high-quality, profitable business model.",78.4,1.0
+EICHERMOT,pro,P08,Operating profit margin of 26.2% points to strong pricing power and cost efficiency.,69.3,1.0
+EICHERMOT,pro,P11,Interest coverage of 114.7x offers a comfortable cushion to service debt obligations.,100.0,0.0
+EICHERMOT,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",84.2,0.0
+EICHERMOT,con,F-CON,Relative weakness: 5-year PAT CAGR of 12.7% trails the universe median of 16.4%.,63.8,-1.0
+GAIL,pro,P09,"Cash flow from operations is 1.27x net profit, signalling high-quality, cash-backed earnings.",64.1,0.333
+GAIL,pro,P11,Interest coverage of 23.6x offers a comfortable cushion to service debt obligations.,100.0,0.0
+GAIL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",67.4,0.0
+GAIL,con,F-CON,Relative weakness: operating profit margin of 10.7% trails the universe median of 25.8%.,75.0,-1.0
+GODREJCP,pro,P08,Operating profit margin of 21.0% points to strong pricing power and cost efficiency.,61.5,1.0
+GODREJCP,con,C01,"Return on equity of -4.5% is weak, falling below the 8% comfort threshold.",78.7,-1.0
+GODREJCP,con,C04,"Free cash flow was negative at Rs.1,365 crore in the latest year, straining internal funding.",87.3,-1.0
+GODREJCP,con,C08,"Net profit margin of -4.0% is thin, leaving little buffer for cost shocks.",80.9,0.0
+GODREJCP,con,C10,"Cash flow from operations is only -3.69x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+GODREJCP,con,C12,The company posted a net loss of Rs.561 crore in the latest year.,65.6,-1.0
+GRASIM,pro,P06,"Profit after tax has compounded at 29.3% over five years, reflecting strong earnings momentum.",81.5,1.0
+GRASIM,pro,P08,Operating profit margin of 20.8% points to strong pricing power and cost efficiency.,61.1,1.0
+GRASIM,pro,P10,A durable 16.5% ten-year revenue CAGR demonstrates a long track record of growth.,73.1,1.0
+GRASIM,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",67.6,0.0
+GRASIM,con,C02,"Return on capital employed of 9.8% is below the 10% mark, suggesting modest capital productivity.",60.3,-1.0
+GRASIM,con,C04,"Free cash flow was negative at Rs.33,833 crore in the latest year, straining internal funding.",100.0,-1.0
+GRASIM,con,C10,"Cash flow from operations is only -1.08x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+HAL,pro,P01,"Return on equity of 3816.6% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+HAL,pro,P02,"Return on capital employed of 2591.0% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+HAL,pro,P06,"Profit after tax has compounded at 26.5% over five years, reflecting strong earnings momentum.",77.2,1.0
+HAL,pro,P07,"Net profit margin of 25.0% indicates a high-quality, profitable business model.",80.0,1.0
+HAL,pro,P08,Operating profit margin of 32.1% points to strong pricing power and cost efficiency.,78.1,1.0
+HAL,pro,P09,"Cash flow from operations is 1.08x net profit, signalling high-quality, cash-backed earnings.",61.2,0.333
+HAL,pro,P11,Interest coverage of 270.9x offers a comfortable cushion to service debt obligations.,100.0,0.0
+HAL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",85.0,0.0
+HAL,con,F-CON,Relative weakness: 5-year revenue CAGR of 8.7% trails the universe median of 11.8%.,63.1,-1.0
+HAVELLS,pro,P09,"Cash flow from operations is 1.54x net profit, signalling high-quality, cash-backed earnings.",68.0,0.333
+HAVELLS,pro,P11,Interest coverage of 25.4x offers a comfortable cushion to service debt obligations.,100.0,0.0
+HAVELLS,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",66.8,0.0
+HAVELLS,con,F-CON,Relative weakness: operating profit margin of 10.1% trails the universe median of 25.8%.,75.0,-1.0
+HCLTECH,pro,P01,"Return on equity of 23.0% signals strong shareholder returns, comfortably above the 20% benchmark.",64.5,1.0
+HCLTECH,pro,P02,"Return on capital employed of 27.1% shows efficient use of capital, above the 20% threshold.",70.6,1.0
+HCLTECH,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+HCLTECH,pro,P08,Operating profit margin of 22.0% points to strong pricing power and cost efficiency.,63.0,1.0
+HCLTECH,pro,P09,"Cash flow from operations is 1.43x net profit, signalling high-quality, cash-backed earnings.",66.4,0.333
+HCLTECH,pro,P10,A durable 15.7% ten-year revenue CAGR demonstrates a long track record of growth.,71.4,1.0
+HCLTECH,pro,P11,Interest coverage of 46.5x offers a comfortable cushion to service debt obligations.,100.0,0.0
+HCLTECH,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",74.3,0.0
+HCLTECH,con,F-CON,Relative weakness: 5-year PAT CAGR of 9.2% trails the universe median of 16.4%.,67.2,-1.0
+HDFCBANK,pro,P05,"Revenue has grown at a 22.0% CAGR over the last five years, outpacing nominal economic growth.",70.4,1.0
+HDFCBANK,pro,P06,"Profit after tax has compounded at 23.9% over five years, reflecting strong earnings momentum.",73.3,1.0
+HDFCBANK,pro,P07,"Net profit margin of 23.1% indicates a high-quality, profitable business model.",76.1,1.0
+HDFCBANK,pro,P08,Operating profit margin of 61.4% points to strong pricing power and cost efficiency.,100.0,1.0
+HDFCBANK,pro,P10,A durable 20.9% ten-year revenue CAGR demonstrates a long track record of growth.,81.8,1.0
+HDFCBANK,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",83.1,0.0
+HDFCBANK,con,C02,"Return on capital employed of 4.8% is below the 10% mark, suggesting modest capital productivity.",67.8,-1.0
+HDFCBANK,con,C10,"Cash flow from operations is only 0.29x net profit, suggesting earnings may be supported by accruals rather than cash.",68.3,-1.0
+HDFCLIFE,pro,P02,"Return on capital employed of 646.0% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+HDFCLIFE,pro,P05,"Revenue has grown at a 21.2% CAGR over the last five years, outpacing nominal economic growth.",69.3,1.0
+HDFCLIFE,pro,P08,Operating profit margin of 99.5% points to strong pricing power and cost efficiency.,100.0,1.0
+HDFCLIFE,pro,P09,"Cash flow from operations is 6.81x net profit, signalling high-quality, cash-backed earnings.",100.0,0.333
+HDFCLIFE,pro,P10,A durable 19.4% ten-year revenue CAGR demonstrates a long track record of growth.,78.9,1.0
+HDFCLIFE,pro,P11,Interest coverage of 192.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+HDFCLIFE,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",61.6,0.0
+HDFCLIFE,con,C04,"Free cash flow was negative at Rs.2,893 crore in the latest year, straining internal funding.",100.0,-1.0
+HDFCLIFE,con,C08,"Net profit margin of 1.6% is thin, leaving little buffer for cost shocks.",64.3,0.0
+HEROMOTOCO,pro,P01,"Return on equity of 21.1% signals strong shareholder returns, comfortably above the 20% benchmark.",61.7,1.0
+HEROMOTOCO,pro,P02,"Return on capital employed of 173.7% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+HEROMOTOCO,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",83.4,0.0
+HEROMOTOCO,pro,P08,Operating profit margin of 86.1% points to strong pricing power and cost efficiency.,100.0,1.0
+HEROMOTOCO,pro,P09,"Cash flow from operations is 1.32x net profit, signalling high-quality, cash-backed earnings.",64.7,0.333
+HEROMOTOCO,pro,P11,Interest coverage of 47.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+HEROMOTOCO,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",69.9,0.0
+HEROMOTOCO,con,F-CON,Relative weakness: 5-year PAT CAGR of 1.5% trails the universe median of 16.4%.,74.9,-1.0
+HINDALCO,pro,P02,"Return on capital employed of 113.6% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+HINDALCO,pro,P08,Operating profit margin of 88.9% points to strong pricing power and cost efficiency.,100.0,1.0
+HINDALCO,pro,P09,"Cash flow from operations is 2.37x net profit, signalling high-quality, cash-backed earnings.",80.5,0.333
+HINDALCO,pro,P11,Interest coverage of 126.5x offers a comfortable cushion to service debt obligations.,100.0,0.0
+HINDALCO,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",64.7,0.0
+HINDALCO,con,F-CON,Relative weakness: net profit margin of 4.7% trails the universe median of 14.2%.,69.5,-1.0
+HINDUNILVR,pro,P01,"Return on equity of 20.1% signals strong shareholder returns, comfortably above the 20% benchmark.",60.1,1.0
+HINDUNILVR,pro,P02,"Return on capital employed of 87.3% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+HINDUNILVR,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+HINDUNILVR,pro,P07,"Net profit margin of 16.6% indicates a high-quality, profitable business model.",63.2,1.0
+HINDUNILVR,pro,P08,Operating profit margin of 76.3% points to strong pricing power and cost efficiency.,100.0,1.0
+HINDUNILVR,pro,P09,"Cash flow from operations is 1.50x net profit, signalling high-quality, cash-backed earnings.",67.6,0.333
+HINDUNILVR,pro,P11,Interest coverage of 57.8x offers a comfortable cushion to service debt obligations.,100.0,0.0
+HINDUNILVR,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",76.6,0.0
+HINDUNILVR,con,F-CON,Relative weakness: 5-year PAT CAGR of 11.2% trails the universe median of 16.4%.,65.3,-1.0
+ICICIBANK,pro,P05,"Revenue has grown at a 17.3% CAGR over the last five years, outpacing nominal economic growth.",63.4,1.0
+ICICIBANK,pro,P06,"Profit after tax has compounded at 51.9% over five years, reflecting strong earnings momentum.",100.0,1.0
+ICICIBANK,pro,P07,"Net profit margin of 28.9% indicates a high-quality, profitable business model.",87.8,1.0
+ICICIBANK,pro,P08,Operating profit margin of 62.4% points to strong pricing power and cost efficiency.,100.0,1.0
+ICICIBANK,pro,P09,"Cash flow from operations is 3.41x net profit, signalling high-quality, cash-backed earnings.",96.2,0.333
+ICICIBANK,pro,P10,A durable 12.4% ten-year revenue CAGR demonstrates a long track record of growth.,64.8,1.0
+ICICIBANK,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",88.9,0.0
+ICICIBANK,con,C02,"Return on capital employed of 5.1% is below the 10% mark, suggesting modest capital productivity.",67.3,-1.0
+ICICIGI,pro,P02,"Return on capital employed of 145.2% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+ICICIGI,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",65.0,0.0
+ICICIGI,pro,P08,Operating profit margin of 87.4% points to strong pricing power and cost efficiency.,100.0,1.0
+ICICIGI,pro,P09,"Cash flow from operations is 1.25x net profit, signalling high-quality, cash-backed earnings.",63.8,0.333
+ICICIGI,pro,P10,A durable 16.8% ten-year revenue CAGR demonstrates a long track record of growth.,73.5,1.0
+ICICIGI,pro,P11,Interest coverage of 160.0x offers a comfortable cushion to service debt obligations.,100.0,0.0
+ICICIGI,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",69.4,0.0
+ICICIGI,con,F-CON,Relative weakness: net profit margin of 9.4% trails the universe median of 14.2%.,64.8,-1.0
+ICICIPRULI,pro,P02,"Return on capital employed of 754.0% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+ICICIPRULI,pro,P05,"Revenue has grown at a 16.8% CAGR over the last five years, outpacing nominal economic growth.",62.8,1.0
+ICICIPRULI,pro,P08,Operating profit margin of 102.0% points to strong pricing power and cost efficiency.,100.0,1.0
+ICICIPRULI,pro,P10,A durable 15.2% ten-year revenue CAGR demonstrates a long track record of growth.,70.5,1.0
+ICICIPRULI,pro,P11,Interest coverage of 31.0x offers a comfortable cushion to service debt obligations.,100.0,0.0
+ICICIPRULI,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",60.9,0.0
+ICICIPRULI,con,C01,"Return on equity of 7.7% is weak, falling below the 8% comfort threshold.",60.4,-1.0
+ICICIPRULI,con,C07,"Profit after tax has declined at a -5.7% CAGR over five years, reflecting earnings pressure.",65.7,-1.0
+ICICIPRULI,con,C08,"Net profit margin of 0.9% is thin, leaving little buffer for cost shocks.",66.2,0.0
+ICICIPRULI,con,C10,"Cash flow from operations is only -8.60x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+INDIGO,pro,P01,"Return on equity of 892.6% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+INDIGO,pro,P02,"Return on capital employed of 4953.5% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+INDIGO,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+INDIGO,pro,P05,"Revenue has grown at a 19.3% CAGR over the last five years, outpacing nominal economic growth.",66.5,1.0
+INDIGO,pro,P06,"Profit after tax has compounded at 120.7% over five years, reflecting strong earnings momentum.",100.0,1.0
+INDIGO,pro,P08,Operating profit margin of 76.3% points to strong pricing power and cost efficiency.,100.0,1.0
+INDIGO,pro,P09,"Cash flow from operations is 2.59x net profit, signalling high-quality, cash-backed earnings.",83.9,0.333
+INDIGO,pro,P10,A durable 20.0% ten-year revenue CAGR demonstrates a long track record of growth.,80.0,1.0
+INDIGO,pro,P11,Interest coverage of 22.6x offers a comfortable cushion to service debt obligations.,100.0,0.0
+INDIGO,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",71.9,0.0
+INDIGO,con,F-CON,Relative weakness: net profit margin of 11.9% trails the universe median of 14.2%.,62.4,-1.0
+INDUSINDBK,pro,P05,"Revenue has grown at a 15.5% CAGR over the last five years, outpacing nominal economic growth.",60.7,1.0
+INDUSINDBK,pro,P06,"Profit after tax has compounded at 22.1% over five years, reflecting strong earnings momentum.",70.6,1.0
+INDUSINDBK,pro,P07,"Net profit margin of 19.6% indicates a high-quality, profitable business model.",69.1,1.0
+INDUSINDBK,pro,P08,Operating profit margin of 38.6% points to strong pricing power and cost efficiency.,87.8,1.0
+INDUSINDBK,pro,P10,A durable 18.7% ten-year revenue CAGR demonstrates a long track record of growth.,77.4,1.0
+INDUSINDBK,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",79.6,0.0
+INDUSINDBK,con,C02,"Return on capital employed of 3.5% is below the 10% mark, suggesting modest capital productivity.",69.8,-1.0
+INDUSINDBK,con,C04,"Free cash flow was negative at Rs.17,468 crore in the latest year, straining internal funding.",100.0,-1.0
+INDUSINDBK,con,C10,"Cash flow from operations is only -1.88x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+INFY,pro,P01,"Return on equity of 29.8% signals strong shareholder returns, comfortably above the 20% benchmark.",74.7,1.0
+INFY,pro,P02,"Return on capital employed of 32.9% shows efficient use of capital, above the 20% threshold.",79.4,1.0
+INFY,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+INFY,pro,P07,"Net profit margin of 17.1% indicates a high-quality, profitable business model.",64.2,1.0
+INFY,pro,P08,Operating profit margin of 23.7% points to strong pricing power and cost efficiency.,65.6,1.0
+INFY,pro,P10,A durable 11.9% ten-year revenue CAGR demonstrates a long track record of growth.,63.7,1.0
+INFY,pro,P11,Interest coverage of 87.5x offers a comfortable cushion to service debt obligations.,100.0,0.0
+INFY,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",77.1,0.0
+INFY,con,F-CON,Relative weakness: 5-year PAT CAGR of 11.2% trails the universe median of 16.4%.,65.2,-1.0
+IOC,pro,P01,"Return on equity of 23.5% signals strong shareholder returns, comfortably above the 20% benchmark.",65.3,1.0
+IOC,pro,P06,"Profit after tax has compounded at 20.1% over five years, reflecting strong earnings momentum.",67.6,1.0
+IOC,pro,P09,"Cash flow from operations is 1.65x net profit, signalling high-quality, cash-backed earnings.",69.7,0.333
+IOC,pro,P11,Interest coverage of 10.3x offers a comfortable cushion to service debt obligations.,75.8,0.0
+IOC,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",65.6,0.0
+IOC,con,F-CON,Relative weakness: operating profit margin of 9.7% trails the universe median of 25.8%.,75.0,-1.0
+IRCTC,pro,P01,"Return on equity of 34.4% signals strong shareholder returns, comfortably above the 20% benchmark.",81.6,1.0
+IRCTC,pro,P02,"Return on capital employed of 42.8% shows efficient use of capital, above the 20% threshold.",94.2,1.0
+IRCTC,pro,P05,"Revenue has grown at a 18.0% CAGR over the last five years, outpacing nominal economic growth.",64.4,1.0
+IRCTC,pro,P06,"Profit after tax has compounded at 29.2% over five years, reflecting strong earnings momentum.",81.3,1.0
+IRCTC,pro,P07,"Net profit margin of 26.0% indicates a high-quality, profitable business model.",82.0,1.0
+IRCTC,pro,P08,Operating profit margin of 34.3% points to strong pricing power and cost efficiency.,81.5,1.0
+IRCTC,pro,P11,Interest coverage of 82.7x offers a comfortable cushion to service debt obligations.,100.0,0.0
+IRCTC,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",86.0,0.0
+IRCTC,con,F-CON,Relative soft spot: 5-year revenue CAGR of 18.0% is the company's narrowest margin over the universe median of 11.8%.,60.0,-1.0
+IRFC,pro,P05,"Revenue has grown at a 19.1% CAGR over the last five years, outpacing nominal economic growth.",66.1,1.0
+IRFC,pro,P06,"Profit after tax has compounded at 23.2% over five years, reflecting strong earnings momentum.",72.4,1.0
+IRFC,pro,P07,"Net profit margin of 24.1% indicates a high-quality, profitable business model.",78.1,1.0
+IRFC,pro,P08,Operating profit margin of 99.5% points to strong pricing power and cost efficiency.,100.0,1.0
+IRFC,pro,P09,"Cash flow from operations is 1.23x net profit, signalling high-quality, cash-backed earnings.",63.5,0.333
+IRFC,pro,P10,A durable 15.7% ten-year revenue CAGR demonstrates a long track record of growth.,71.4,1.0
+IRFC,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",84.1,0.0
+IRFC,con,C02,"Return on capital employed of 5.7% is below the 10% mark, suggesting modest capital productivity.",66.4,-1.0
+ITC,pro,P01,"Return on equity of 27.9% signals strong shareholder returns, comfortably above the 20% benchmark.",71.8,1.0
+ITC,pro,P02,"Return on capital employed of 32.6% shows efficient use of capital, above the 20% threshold.",79.0,1.0
+ITC,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+ITC,pro,P07,"Net profit margin of 29.3% indicates a high-quality, profitable business model.",88.6,1.0
+ITC,pro,P08,Operating profit margin of 37.0% points to strong pricing power and cost efficiency.,85.5,1.0
+ITC,pro,P11,Interest coverage of 363.0x offers a comfortable cushion to service debt obligations.,100.0,0.0
+ITC,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",89.3,0.0
+ITC,con,F-CON,Relative weakness: 5-year PAT CAGR of 10.1% trails the universe median of 16.4%.,66.3,-1.0
+JINDALSTEL,pro,P08,Operating profit margin of 20.3% points to strong pricing power and cost efficiency.,60.4,1.0
+JINDALSTEL,pro,P09,"Cash flow from operations is 1.01x net profit, signalling high-quality, cash-backed earnings.",60.2,0.333
+JINDALSTEL,pro,P10,A durable 10.1% ten-year revenue CAGR demonstrates a long track record of growth.,60.1,1.0
+JINDALSTEL,pro,P11,Interest coverage of 8.0x offers a comfortable cushion to service debt obligations.,69.0,0.0
+JINDALSTEL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",71.8,0.0
+JINDALSTEL,con,C04,"Free cash flow was negative at Rs.2,336 crore in the latest year, straining internal funding.",100.0,-1.0
+JIOFIN,pro,P03,"The company is virtually debt free (debt-to-equity of 0), reducing financial risk.",92.0,0.0
+JIOFIN,pro,P07,"Net profit margin of 86.5% indicates a high-quality, profitable business model.",100.0,1.0
+JIOFIN,pro,P08,Operating profit margin of 84.0% points to strong pricing power and cost efficiency.,100.0,1.0
+JIOFIN,pro,P11,Interest coverage of 198.8x offers a comfortable cushion to service debt obligations.,100.0,0.0
+JIOFIN,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",100.0,0.0
+JIOFIN,con,C01,"Return on equity of 1.2% is weak, falling below the 8% comfort threshold.",70.3,-1.0
+JIOFIN,con,C02,"Return on capital employed of 1.1% is below the 10% mark, suggesting modest capital productivity.",73.3,-1.0
+JIOFIN,con,C10,"Cash flow from operations is only -0.42x net profit, suggesting earnings may be supported by accruals rather than cash.",96.9,-1.0
+JSWENERGY,pro,P06,"Profit after tax has compounded at 20.3% over five years, reflecting strong earnings momentum.",68.0,1.0
+JSWENERGY,pro,P07,"Net profit margin of 15.0% indicates a high-quality, profitable business model.",60.0,1.0
+JSWENERGY,pro,P08,Operating profit margin of 46.9% points to strong pricing power and cost efficiency.,100.0,1.0
+JSWENERGY,pro,P09,"Cash flow from operations is 3.61x net profit, signalling high-quality, cash-backed earnings.",99.2,0.333
+JSWENERGY,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",75.0,0.0
+JSWENERGY,con,C02,"Return on capital employed of 7.2% is below the 10% mark, suggesting modest capital productivity.",64.3,-1.0
+JSWENERGY,con,C04,"Free cash flow was negative at Rs.1,963 crore in the latest year, straining internal funding.",99.3,-1.0
+JSWSTEEL,pro,P05,"Revenue has grown at a 15.6% CAGR over the last five years, outpacing nominal economic growth.",60.9,1.0
+JSWSTEEL,pro,P09,"Cash flow from operations is 1.35x net profit, signalling high-quality, cash-backed earnings.",65.2,0.333
+JSWSTEEL,pro,P10,A durable 13.1% ten-year revenue CAGR demonstrates a long track record of growth.,66.1,1.0
+JSWSTEEL,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",65.1,0.0
+JSWSTEEL,con,C04,"Free cash flow was negative at Rs.2,389 crore in the latest year, straining internal funding.",100.0,-1.0
+KOTAKBANK,pro,P06,"Profit after tax has compounded at 20.4% over five years, reflecting strong earnings momentum.",68.1,1.0
+KOTAKBANK,pro,P07,"Net profit margin of 32.4% indicates a high-quality, profitable business model.",94.8,1.0
+KOTAKBANK,pro,P08,Operating profit margin of 83.7% points to strong pricing power and cost efficiency.,100.0,1.0
+KOTAKBANK,pro,P10,A durable 16.7% ten-year revenue CAGR demonstrates a long track record of growth.,73.4,1.0
+KOTAKBANK,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",92.4,0.0
+KOTAKBANK,con,C02,"Return on capital employed of 7.1% is below the 10% mark, suggesting modest capital productivity.",64.3,-1.0
+LICI,pro,P01,"Return on equity of 49.4% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+LICI,pro,P02,"Return on capital employed of 39.1% shows efficient use of capital, above the 20% threshold.",88.6,1.0
+LICI,pro,P03,"The company is virtually debt free (debt-to-equity of 0), reducing financial risk.",92.0,0.0
+LICI,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+LICI,pro,P06,"Profit after tax has compounded at 73.2% over five years, reflecting strong earnings momentum.",100.0,1.0
+LICI,pro,P11,Interest coverage of 371.9x offers a comfortable cushion to service debt obligations.,100.0,0.0
+LICI,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",64.8,0.0
+LICI,con,C09,"Operating profit margin of 3.9% is low, signalling limited operating leverage.",72.4,-1.0
+LODHA,pro,P07,"Net profit margin of 15.1% indicates a high-quality, profitable business model.",60.1,1.0
+LODHA,pro,P08,Operating profit margin of 25.8% points to strong pricing power and cost efficiency.,68.8,1.0
+LODHA,pro,P09,"Cash flow from operations is 1.62x net profit, signalling high-quality, cash-backed earnings.",69.2,0.333
+LODHA,pro,P10,A durable 13.3% ten-year revenue CAGR demonstrates a long track record of growth.,66.6,1.0
+LODHA,pro,P11,Interest coverage of 5.6x offers a comfortable cushion to service debt obligations.,61.9,0.0
+LODHA,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",75.1,0.0
+LODHA,con,C02,"Return on capital employed of 9.8% is below the 10% mark, suggesting modest capital productivity.",60.3,-1.0
+LODHA,con,C04,"Free cash flow was negative at Rs.435 crore in the latest year, straining internal funding.",68.7,-1.0
+LODHA,con,C06,"Revenue has contracted at a -2.8% CAGR over the last five years, signalling weak demand.",62.8,-1.0
+LODHA,con,C07,"Profit after tax has declined at a -1.1% CAGR over five years, reflecting earnings pressure.",61.1,-1.0
+LT,pro,P01,"Return on equity of 77.7% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+LT,pro,P02,"Return on capital employed of 118.5% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+LT,pro,P09,"Cash flow from operations is 1.17x net profit, signalling high-quality, cash-backed earnings.",62.6,0.333
+LT,pro,P10,A durable 10.0% ten-year revenue CAGR demonstrates a long track record of growth.,60.1,1.0
+LT,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",67.0,0.0
+LT,con,F-CON,Relative weakness: operating profit margin of 13.5% trails the universe median of 25.8%.,72.3,-1.0
+LTIM,pro,P01,"Return on equity of 22.9% signals strong shareholder returns, comfortably above the 20% benchmark.",64.4,1.0
+LTIM,pro,P02,"Return on capital employed of 25.2% shows efficient use of capital, above the 20% threshold.",67.8,1.0
+LTIM,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",75.9,0.0
+LTIM,pro,P05,"Revenue has grown at a 30.3% CAGR over the last five years, outpacing nominal economic growth.",83.0,1.0
+LTIM,pro,P06,"Profit after tax has compounded at 24.8% over five years, reflecting strong earnings momentum.",74.7,1.0
+LTIM,pro,P09,"Cash flow from operations is 1.24x net profit, signalling high-quality, cash-backed earnings.",63.5,0.333
+LTIM,pro,P10,A durable 21.9% ten-year revenue CAGR demonstrates a long track record of growth.,83.7,1.0
+LTIM,pro,P11,Interest coverage of 31.9x offers a comfortable cushion to service debt obligations.,100.0,0.0
+LTIM,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",72.9,0.0
+LTIM,con,F-CON,Relative weakness: operating profit margin of 18.0% trails the universe median of 25.8%.,67.9,-1.0
+M&M,pro,P06,"Profit after tax has compounded at 15.3% over five years, reflecting strong earnings momentum.",60.5,1.0
+M&M,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",68.8,0.0
+M&M,con,C04,"Free cash flow was negative at Rs.11,245 crore in the latest year, straining internal funding.",100.0,-1.0
+M&M,con,C10,"Cash flow from operations is only -0.46x net profit, suggesting earnings may be supported by accruals rather than cash.",98.4,-1.0
+MARUTI,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",86.1,0.0
+MARUTI,pro,P09,"Cash flow from operations is 1.25x net profit, signalling high-quality, cash-backed earnings.",63.7,0.333
+MARUTI,pro,P10,A durable 12.3% ten-year revenue CAGR demonstrates a long track record of growth.,64.6,1.0
+MARUTI,pro,P11,Interest coverage of 117.9x offers a comfortable cushion to service debt obligations.,100.0,0.0
+MARUTI,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",69.5,0.0
+MARUTI,con,F-CON,Relative weakness: operating profit margin of 13.1% trails the universe median of 25.8%.,72.7,-1.0
+MOTHERSON,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",81.6,0.0
+MOTHERSON,pro,P09,"Cash flow from operations is 2.51x net profit, signalling high-quality, cash-backed earnings.",82.6,0.333
+MOTHERSON,pro,P10,A durable 12.5% ten-year revenue CAGR demonstrates a long track record of growth.,65.0,1.0
+MOTHERSON,pro,P11,Interest coverage of 5.2x offers a comfortable cushion to service debt obligations.,60.7,0.0
+MOTHERSON,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",63.1,0.0
+MOTHERSON,con,F-CON,Relative weakness: operating profit margin of 9.4% trails the universe median of 25.8%.,75.0,-1.0
+NAUKRI,pro,P05,"Revenue has grown at a 17.1% CAGR over the last five years, outpacing nominal economic growth.",63.2,1.0
+NAUKRI,pro,P07,"Net profit margin of 23.5% indicates a high-quality, profitable business model.",76.9,1.0
+NAUKRI,pro,P08,Operating profit margin of 28.0% points to strong pricing power and cost efficiency.,72.1,1.0
+NAUKRI,pro,P09,"Cash flow from operations is 1.18x net profit, signalling high-quality, cash-backed earnings.",62.7,0.333
+NAUKRI,pro,P10,A durable 16.2% ten-year revenue CAGR demonstrates a long track record of growth.,72.3,1.0
+NAUKRI,pro,P11,Interest coverage of 29.0x offers a comfortable cushion to service debt obligations.,100.0,0.0
+NAUKRI,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",83.5,0.0
+NAUKRI,con,C01,"Return on equity of 2.0% is weak, falling below the 8% comfort threshold.",69.1,-1.0
+NAUKRI,con,C02,"Return on capital employed of 2.0% is below the 10% mark, suggesting modest capital productivity.",72.0,-1.0
+NAUKRI,con,C04,"Free cash flow was negative at Rs.150 crore in the latest year, straining internal funding.",63.0,-1.0
+NESTLEIND,pro,P01,"Return on equity of 117.8% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+NESTLEIND,pro,P02,"Return on capital employed of 143.1% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+NESTLEIND,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",80.4,0.0
+NESTLEIND,pro,P07,"Net profit margin of 16.1% indicates a high-quality, profitable business model.",62.2,1.0
+NESTLEIND,pro,P08,Operating profit margin of 23.8% points to strong pricing power and cost efficiency.,65.7,1.0
+NESTLEIND,pro,P09,"Cash flow from operations is 1.06x net profit, signalling high-quality, cash-backed earnings.",60.9,0.333
+NESTLEIND,pro,P11,Interest coverage of 41.2x offers a comfortable cushion to service debt obligations.,100.0,0.0
+NESTLEIND,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",76.1,0.0
+NESTLEIND,con,F-CON,Relative weakness: operating profit margin of 23.8% trails the universe median of 25.8%.,62.0,-1.0
+NHPC,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",72.9,0.0
+NHPC,pro,P07,"Net profit margin of 41.8% indicates a high-quality, profitable business model.",100.0,1.0
+NHPC,pro,P08,Operating profit margin of 49.9% points to strong pricing power and cost efficiency.,100.0,1.0
+NHPC,pro,P09,"Cash flow from operations is 1.72x net profit, signalling high-quality, cash-backed earnings.",70.8,0.333
+NHPC,pro,P11,Interest coverage of 11.2x offers a comfortable cushion to service debt obligations.,78.7,0.0
+NHPC,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",100.0,0.0
+NHPC,con,C02,"Return on capital employed of 5.1% is below the 10% mark, suggesting modest capital productivity.",67.4,-1.0
+NTPC,pro,P08,Operating profit margin of 28.8% points to strong pricing power and cost efficiency.,73.2,1.0
+NTPC,pro,P09,"Cash flow from operations is 1.91x net profit, signalling high-quality, cash-backed earnings.",73.7,0.333
+NTPC,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",72.0,0.0
+NTPC,con,C02,"Return on capital employed of 8.9% is below the 10% mark, suggesting modest capital productivity.",61.7,-1.0
+ONGC,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+ONGC,pro,P09,"Cash flow from operations is 1.74x net profit, signalling high-quality, cash-backed earnings.",71.1,0.333
+ONGC,pro,P10,A durable 13.0% ten-year revenue CAGR demonstrates a long track record of growth.,66.0,1.0
+ONGC,pro,P11,Interest coverage of 11.4x offers a comfortable cushion to service debt obligations.,79.1,0.0
+ONGC,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",69.7,0.0
+ONGC,con,F-CON,Relative weakness: operating profit margin of 17.4% trails the universe median of 25.8%.,68.4,-1.0
+PFC,pro,P01,"Return on equity of 26.2% signals strong shareholder returns, comfortably above the 20% benchmark.",69.2,1.0
+PFC,pro,P06,"Profit after tax has compounded at 15.9% over five years, reflecting strong earnings momentum.",61.4,1.0
+PFC,pro,P07,"Net profit margin of 28.9% indicates a high-quality, profitable business model.",87.8,1.0
+PFC,pro,P08,Operating profit margin of 36.7% points to strong pricing power and cost efficiency.,85.0,1.0
+PFC,pro,P10,A durable 15.6% ten-year revenue CAGR demonstrates a long track record of growth.,71.3,1.0
+PFC,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",88.9,0.0
+PFC,con,C02,"Return on capital employed of 3.5% is below the 10% mark, suggesting modest capital productivity.",69.8,-1.0
+PFC,con,C04,"Free cash flow was negative at Rs.101,229 crore in the latest year, straining internal funding.",100.0,-1.0
+PFC,con,C10,"Cash flow from operations is only -3.70x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+PIDILITIND,pro,P01,"Return on equity of 20.8% signals strong shareholder returns, comfortably above the 20% benchmark.",61.2,1.0
+PIDILITIND,pro,P02,"Return on capital employed of 26.9% shows efficient use of capital, above the 20% threshold.",70.4,1.0
+PIDILITIND,pro,P08,Operating profit margin of 21.9% points to strong pricing power and cost efficiency.,62.8,1.0
+PIDILITIND,pro,P09,"Cash flow from operations is 1.56x net profit, signalling high-quality, cash-backed earnings.",68.4,0.333
+PIDILITIND,pro,P10,A durable 11.2% ten-year revenue CAGR demonstrates a long track record of growth.,62.4,1.0
+PIDILITIND,pro,P11,Interest coverage of 54.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+PIDILITIND,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",74.1,0.0
+PIDILITIND,con,F-CON,Relative weakness: operating profit margin of 21.9% trails the universe median of 25.8%.,64.0,-1.0
+PNB,pro,P01,"Return on equity of 61.3% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+PNB,pro,P05,"Revenue has grown at a 15.9% CAGR over the last five years, outpacing nominal economic growth.",61.4,1.0
+PNB,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",68.4,0.0
+PNB,con,C04,"Free cash flow was negative at Rs.29,445 crore in the latest year, straining internal funding.",100.0,-1.0
+PNB,con,C10,"Cash flow from operations is only -3.05x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+POWERGRID,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+POWERGRID,pro,P07,"Net profit margin of 34.0% indicates a high-quality, profitable business model.",97.9,1.0
+POWERGRID,pro,P08,Operating profit margin of 86.9% points to strong pricing power and cost efficiency.,100.0,1.0
+POWERGRID,pro,P09,"Cash flow from operations is 2.39x net profit, signalling high-quality, cash-backed earnings.",80.9,0.333
+POWERGRID,pro,P10,A durable 11.4% ten-year revenue CAGR demonstrates a long track record of growth.,62.8,1.0
+POWERGRID,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",94.0,0.0
+POWERGRID,con,F-CON,Relative weakness: 5-year PAT CAGR of 9.2% trails the universe median of 16.4%.,67.2,-1.0
+RECLTD,pro,P01,"Return on equity of 20.4% signals strong shareholder returns, comfortably above the 20% benchmark.",60.6,1.0
+RECLTD,pro,P06,"Profit after tax has compounded at 19.8% over five years, reflecting strong earnings momentum.",67.1,1.0
+RECLTD,pro,P07,"Net profit margin of 29.8% indicates a high-quality, profitable business model.",89.5,1.0
+RECLTD,pro,P08,Operating profit margin of 100.8% points to strong pricing power and cost efficiency.,100.0,1.0
+RECLTD,pro,P10,A durable 10.7% ten-year revenue CAGR demonstrates a long track record of growth.,61.4,1.0
+RECLTD,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",89.8,0.0
+RECLTD,con,C02,"Return on capital employed of 9.3% is below the 10% mark, suggesting modest capital productivity.",61.1,-1.0
+RECLTD,con,C04,"Free cash flow was negative at Rs.59,554 crore in the latest year, straining internal funding.",100.0,-1.0
+RECLTD,con,C05,"Free cash flow has been negative for three consecutive years, indicating sustained cash burn.",75.0,-1.0
+RECLTD,con,C10,"Cash flow from operations is only -4.08x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+RELIANCE,pro,P09,"Cash flow from operations is 2.01x net profit, signalling high-quality, cash-backed earnings.",75.1,0.333
+RELIANCE,pro,P11,Interest coverage of 7.7x offers a comfortable cushion to service debt obligations.,68.2,0.0
+RELIANCE,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",68.8,0.0
+RELIANCE,con,C02,"Return on capital employed of 8.9% is below the 10% mark, suggesting modest capital productivity.",61.6,-1.0
+SBILIFE,pro,P03,"The company is virtually debt free (debt-to-equity of 0), reducing financial risk.",92.0,0.0
+SBILIFE,pro,P05,"Revenue has grown at a 24.2% CAGR over the last five years, outpacing nominal economic growth.",73.8,1.0
+SBILIFE,pro,P09,"Cash flow from operations is 15.38x net profit, signalling high-quality, cash-backed earnings.",100.0,0.333
+SBILIFE,pro,P10,A durable 22.6% ten-year revenue CAGR demonstrates a long track record of growth.,85.1,1.0
+SBILIFE,pro,P11,Interest coverage of 240.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+SBILIFE,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",61.4,0.0
+SBILIFE,con,C02,"Return on capital employed of 1.1% is below the 10% mark, suggesting modest capital productivity.",73.3,-1.0
+SBILIFE,con,C04,"Free cash flow was negative at Rs.2,099 crore in the latest year, straining internal funding.",100.0,-1.0
+SBILIFE,con,C08,"Net profit margin of 1.4% is thin, leaving little buffer for cost shocks.",64.7,0.0
+SBILIFE,con,C09,"Operating profit margin of 0.2% is low, signalling limited operating leverage.",83.4,-1.0
+SBIN,pro,P03,"The company is virtually debt free (debt-to-equity of 0), reducing financial risk.",92.0,0.0
+SBIN,pro,P06,"Profit after tax has compounded at 83.4% over five years, reflecting strong earnings momentum.",100.0,1.0
+SBIN,pro,P07,"Net profit margin of 15.8% indicates a high-quality, profitable business model.",61.7,1.0
+SBIN,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",75.8,0.0
+SBIN,con,C09,"Operating profit margin of -13.7% is low, signalling limited operating leverage.",100.0,-1.0
+SBIN,con,C10,"Cash flow from operations is only 0.31x net profit, suggesting earnings may be supported by accruals rather than cash.",67.6,-1.0
+SHREECEM,pro,P08,Operating profit margin of 22.0% points to strong pricing power and cost efficiency.,63.0,1.0
+SHREECEM,pro,P09,"Cash flow from operations is 1.93x net profit, signalling high-quality, cash-backed earnings.",74.0,0.333
+SHREECEM,pro,P10,A durable 14.2% ten-year revenue CAGR demonstrates a long track record of growth.,68.5,1.0
+SHREECEM,pro,P11,Interest coverage of 19.8x offers a comfortable cushion to service debt obligations.,100.0,0.0
+SHREECEM,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",68.4,0.0
+SHREECEM,con,F-CON,Relative weakness: return on equity of 8.4% trails the universe median of 16.7%.,68.3,-1.0
+SHRIRAMFIN,pro,P05,"Revenue has grown at a 18.6% CAGR over the last five years, outpacing nominal economic growth.",65.3,1.0
+SHRIRAMFIN,pro,P06,"Profit after tax has compounded at 23.5% over five years, reflecting strong earnings momentum.",72.7,1.0
+SHRIRAMFIN,pro,P07,"Net profit margin of 20.3% indicates a high-quality, profitable business model.",70.7,1.0
+SHRIRAMFIN,pro,P08,Operating profit margin of 28.9% points to strong pricing power and cost efficiency.,73.4,1.0
+SHRIRAMFIN,pro,P10,A durable 15.7% ten-year revenue CAGR demonstrates a long track record of growth.,71.4,1.0
+SHRIRAMFIN,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",80.3,0.0
+SHRIRAMFIN,con,C02,"Return on capital employed of 4.1% is below the 10% mark, suggesting modest capital productivity.",68.9,-1.0
+SHRIRAMFIN,con,C04,"Free cash flow was negative at Rs.31,359 crore in the latest year, straining internal funding.",100.0,-1.0
+SHRIRAMFIN,con,C05,"Free cash flow has been negative for three consecutive years, indicating sustained cash burn.",75.0,-1.0
+SHRIRAMFIN,con,C10,"Cash flow from operations is only -4.20x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+SIEMENS,pro,P06,"Profit after tax has compounded at 19.9% over five years, reflecting strong earnings momentum.",67.3,1.0
+SIEMENS,pro,P11,Interest coverage of 67.2x offers a comfortable cushion to service debt obligations.,100.0,0.0
+SIEMENS,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",72.2,0.0
+SIEMENS,con,F-CON,Relative weakness: operating profit margin of 14.0% trails the universe median of 25.8%.,71.9,-1.0
+SUNPHARMA,pro,P06,"Profit after tax has compounded at 24.5% over five years, reflecting strong earnings momentum.",74.3,1.0
+SUNPHARMA,pro,P07,"Net profit margin of 19.8% indicates a high-quality, profitable business model.",69.6,1.0
+SUNPHARMA,pro,P08,Operating profit margin of 26.8% points to strong pricing power and cost efficiency.,70.3,1.0
+SUNPHARMA,pro,P09,"Cash flow from operations is 1.26x net profit, signalling high-quality, cash-backed earnings.",63.9,0.333
+SUNPHARMA,pro,P10,A durable 11.7% ten-year revenue CAGR demonstrates a long track record of growth.,63.3,1.0
+SUNPHARMA,pro,P11,Interest coverage of 58.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+SUNPHARMA,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",79.8,0.0
+SUNPHARMA,con,F-CON,Relative weakness: return on equity of 15.1% trails the universe median of 16.7%.,61.6,-1.0
+TATACONSUM,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",65.2,0.0
+TATACONSUM,pro,P05,"Revenue has grown at a 16.0% CAGR over the last five years, outpacing nominal economic growth.",61.4,1.0
+TATACONSUM,pro,P06,"Profit after tax has compounded at 21.6% over five years, reflecting strong earnings momentum.",69.9,1.0
+TATACONSUM,pro,P09,"Cash flow from operations is 1.59x net profit, signalling high-quality, cash-backed earnings.",68.9,0.333
+TATACONSUM,pro,P11,Interest coverage of 25.3x offers a comfortable cushion to service debt obligations.,100.0,0.0
+TATACONSUM,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",68.0,0.0
+TATACONSUM,con,C01,"Return on equity of 7.6% is weak, falling below the 8% comfort threshold.",60.6,-1.0
+TATACONSUM,con,C02,"Return on capital employed of 9.8% is below the 10% mark, suggesting modest capital productivity.",60.4,-1.0
+TATAMOTORS,pro,P01,"Return on equity of 37.5% signals strong shareholder returns, comfortably above the 20% benchmark.",86.2,1.0
+TATAMOTORS,pro,P09,"Cash flow from operations is 2.14x net profit, signalling high-quality, cash-backed earnings.",77.0,0.333
+TATAMOTORS,pro,P11,Interest coverage of 6.5x offers a comfortable cushion to service debt obligations.,64.6,0.0
+TATAMOTORS,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",67.3,0.0
+TATAMOTORS,con,F-CON,Relative weakness: operating profit margin of 13.6% trails the universe median of 25.8%.,72.2,-1.0
+TATAPOWER,pro,P05,"Revenue has grown at a 15.5% CAGR over the last five years, outpacing nominal economic growth.",60.8,1.0
+TATAPOWER,pro,P09,"Cash flow from operations is 2.94x net profit, signalling high-quality, cash-backed earnings.",89.1,0.333
+TATAPOWER,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",67.0,0.0
+TATAPOWER,con,C02,"Return on capital employed of 8.1% is below the 10% mark, suggesting modest capital productivity.",62.9,-1.0
+TATASTEEL,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+TATASTEEL,con,C01,"Return on equity of -5.3% is weak, falling below the 8% comfort threshold.",80.0,-1.0
+TATASTEEL,con,C02,"Return on capital employed of 6.9% is below the 10% mark, suggesting modest capital productivity.",64.6,-1.0
+TATASTEEL,con,C08,"Net profit margin of -2.1% is thin, leaving little buffer for cost shocks.",75.4,0.0
+TATASTEEL,con,C10,"Cash flow from operations is only -4.13x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0
+TATASTEEL,con,C12,"The company posted a net loss of Rs.4,910 crore in the latest year.",100.0,-1.0
+TCS,pro,P01,"Return on equity of 50.9% signals strong shareholder returns, comfortably above the 20% benchmark.",100.0,1.0
+TCS,pro,P02,"Return on capital employed of 60.2% shows efficient use of capital, above the 20% threshold.",100.0,1.0
+TCS,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+TCS,pro,P07,"Net profit margin of 19.1% indicates a high-quality, profitable business model.",68.3,1.0
+TCS,pro,P08,Operating profit margin of 26.7% points to strong pricing power and cost efficiency.,70.0,1.0
+TCS,pro,P10,A durable 11.4% ten-year revenue CAGR demonstrates a long track record of growth.,62.8,1.0
+TCS,pro,P11,Interest coverage of 87.1x offers a comfortable cushion to service debt obligations.,100.0,0.0
+TCS,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",79.1,0.0
+TCS,con,F-CON,Relative weakness: 5-year PAT CAGR of 7.9% trails the universe median of 16.4%.,68.6,-1.0
+TECHM,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",100.0,0.0
+TECHM,pro,P09,"Cash flow from operations is 2.66x net profit, signalling high-quality, cash-backed earnings.",84.9,0.333
+TECHM,pro,P10,A durable 10.7% ten-year revenue CAGR demonstrates a long track record of growth.,61.4,1.0
+TECHM,pro,P11,Interest coverage of 13.9x offers a comfortable cushion to service debt obligations.,86.6,0.0
+TECHM,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",64.6,0.0
+TECHM,con,C02,"Return on capital employed of 9.2% is below the 10% mark, suggesting modest capital productivity.",61.2,-1.0
+TECHM,con,C07,"Profit after tax has declined at a -11.0% CAGR over five years, reflecting earnings pressure.",71.0,-1.0
+TECHM,con,C13,"Dividend payout of 150% exceeds earnings, which may be unsustainable over time.",70.0,0.0
+TITAN,pro,P01,"Return on equity of 37.2% signals strong shareholder returns, comfortably above the 20% benchmark.",85.8,1.0
+TITAN,pro,P05,"Revenue has grown at a 20.9% CAGR over the last five years, outpacing nominal economic growth.",68.8,1.0
+TITAN,pro,P06,"Profit after tax has compounded at 20.3% over five years, reflecting strong earnings momentum.",67.9,1.0
+TITAN,pro,P10,A durable 16.7% ten-year revenue CAGR demonstrates a long track record of growth.,73.4,1.0
+TITAN,pro,P11,Interest coverage of 9.4x offers a comfortable cushion to service debt obligations.,73.2,0.0
+TITAN,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",66.8,0.0
+TITAN,con,C10,"Cash flow from operations is only 0.48x net profit, suggesting earnings may be supported by accruals rather than cash.",60.6,-1.0
+TORNTPHARM,pro,P01,"Return on equity of 24.2% signals strong shareholder returns, comfortably above the 20% benchmark.",66.2,1.0
+TORNTPHARM,pro,P02,"Return on capital employed of 23.5% shows efficient use of capital, above the 20% threshold.",65.3,1.0
+TORNTPHARM,pro,P04,"Free cash flow has stayed positive for at least the last five consecutive years, indicating self-funding operations.",75.9,0.0
+TORNTPHARM,pro,P06,"Profit after tax has compounded at 30.6% over five years, reflecting strong earnings momentum.",83.4,1.0
+TORNTPHARM,pro,P07,"Net profit margin of 15.4% indicates a high-quality, profitable business model.",60.9,1.0
+TORNTPHARM,pro,P08,Operating profit margin of 31.4% points to strong pricing power and cost efficiency.,77.1,1.0
+TORNTPHARM,pro,P09,"Cash flow from operations is 1.97x net profit, signalling high-quality, cash-backed earnings.",74.6,0.333
+TORNTPHARM,pro,P11,Interest coverage of 9.9x offers a comfortable cushion to service debt obligations.,74.8,0.0
+TORNTPHARM,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",75.4,0.0
+TORNTPHARM,con,F-CON,Relative weakness: 5-year revenue CAGR of 6.9% trails the universe median of 11.8%.,64.9,-1.0
+TRENT,pro,P01,"Return on equity of 36.3% signals strong shareholder returns, comfortably above the 20% benchmark.",84.5,1.0
+TRENT,pro,P02,"Return on capital employed of 22.3% shows efficient use of capital, above the 20% threshold.",63.5,1.0
+TRENT,pro,P05,"Revenue has grown at a 36.3% CAGR over the last five years, outpacing nominal economic growth.",92.0,1.0
+TRENT,pro,P06,"Profit after tax has compounded at 73.1% over five years, reflecting strong earnings momentum.",100.0,1.0
+TRENT,pro,P10,A durable 18.2% ten-year revenue CAGR demonstrates a long track record of growth.,76.3,1.0
+TRENT,pro,P11,Interest coverage of 8.0x offers a comfortable cushion to service debt obligations.,69.1,0.0
+TRENT,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",71.9,0.0
+TRENT,con,F-CON,Relative weakness: operating profit margin of 15.9% trails the universe median of 25.8%.,69.9,-1.0
+TVSMOTOR,pro,P01,"Return on equity of 26.2% signals strong shareholder returns, comfortably above the 20% benchmark.",69.3,1.0
+TVSMOTOR,pro,P06,"Profit after tax has compounded at 19.7% over five years, reflecting strong earnings momentum.",67.0,1.0
+TVSMOTOR,pro,P10,A durable 16.7% ten-year revenue CAGR demonstrates a long track record of growth.,73.3,1.0
+TVSMOTOR,pro,P12,"The company reported a net profit in the latest year, confirming baseline profitability.",64.5,0.0
+TVSMOTOR,con,C03,"Debt-to-equity of 3.83 is elevated, raising balance-sheet risk for a non-financial business.",78.3,-1.0
+TVSMOTOR,con,C04,"Free cash flow was negative at Rs.2,254 crore in the latest year, straining internal funding.",100.0,-1.0
+TVSMOTOR,con,C05,"Free cash flow has been negative for three consecutive years, indicating sustained cash burn.",75.0,-1.0
+TVSMOTOR,con,C10,"Cash flow from operations is only -0.70x net profit, suggesting earnings may be supported by accruals rather than cash.",100.0,-1.0

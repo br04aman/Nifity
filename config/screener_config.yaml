@@ -1,0 +1,104 @@
+version: 1
+# ---------------------------------------------------------------------------
+# Screener configuration — all thresholds live here. Analysts edit this file;
+# no code changes are needed to create custom screens.
+# ---------------------------------------------------------------------------
+
+# Number of results returned per preset if no limit is supplied.
+default_limit: 50
+
+# Composite score weights (Section 25.1 of the project document).
+composite_weights:
+  profitability: { roe: 0.35 }   # ROE 100% of the profitability block
+  # finer-grained weights used by the ranking engine:
+  roe: 0.15
+  roce: 0.10
+  npm: 0.10
+  fcf_cagr_5yr: 0.15
+  cfo_pat: 0.10
+  fcf_positive: 0.05
+  revenue_cagr_5yr: 0.10
+  pat_cagr_5yr: 0.10
+  debt_to_equity: 0.10
+  interest_coverage: 0.05
+
+# Leverage score lookup (linear interpolation between these control points).
+de_score_points:
+  "0": 100
+  "0.5": 85
+  "1": 70
+  "2": 50
+  "5": 0
+
+icr_score_points:
+  "10": 100
+  "5": 75
+  "3": 50
+  "1.5": 0
+
+# Preset screeners (6 templates). Each filter is metric: {min|max: value}.
+presets:
+  quality_compounder:
+    label: Quality Compounder
+    description: ROE > 15%, D/E < 1.0, FCF > 0, Revenue CAGR 5yr > 10%
+    filters:
+      return_on_equity_pct: { min: 15 }
+      debt_to_equity: { max: 1.0 }
+      free_cash_flow_cr: { min: 0 }
+      revenue_cagr_5yr: { min: 10 }
+    rank_by: composite_score
+    rank_desc: true
+
+  value_pick:
+    label: Value Pick
+    description: P/E < 20, P/B < 3.0, D/E < 2.0, Dividend Yield > 1%
+    filters:
+      pe_ratio: { max: 20 }
+      pb_ratio: { max: 3.0 }
+      debt_to_equity: { max: 2.0 }
+      dividend_yield_pct: { min: 1 }
+    rank_by: fcf_yield
+    rank_desc: true
+
+  growth_accelerator:
+    label: Growth Accelerator
+    description: PAT CAGR 5yr > 20%, Revenue CAGR 5yr > 15%, D/E < 2.0
+    filters:
+      pat_cagr_5yr: { min: 20 }
+      revenue_cagr_5yr: { min: 15 }
+      debt_to_equity: { max: 2.0 }
+    rank_by: pat_cagr_5yr
+    rank_desc: true
+
+  dividend_champion:
+    label: Dividend Champion
+    description: Dividend Yield > 2%, Dividend Payout < 80%, FCF > 0
+    filters:
+      dividend_yield_pct: { min: 2 }
+      dividend_payout_ratio_pct: { max: 80 }
+      free_cash_flow_cr: { min: 0 }
+    rank_by: dividend_yield_pct
+    rank_desc: true
+
+  debt_free_blue_chip:
+    label: Debt-Free Blue Chip
+    description: D/E = 0, ROE > 12%, Revenue > 5,000 Cr
+    filters:
+      debt_to_equity: { max: 0.0001 }
+      return_on_equity_pct: { min: 12 }
+      sales: { min: 5000 }
+    rank_by: return_on_equity_pct
+    rank_desc: true
+
+  turnaround_watch:
+    label: Turnaround Watch
+    description: Revenue CAGR 3yr > 10%, FCF improving (positive latest yr), D/E declining
+    filters:
+      revenue_cagr_3yr: { min: 10 }
+      free_cash_flow_cr: { min: 0 }
+    rank_by: revenue_cagr_3yr
+    rank_desc: true
+
+# Custom filter builder defaults — analysts may add arbitrary metric thresholds.
+custom:
+  filters: {}
