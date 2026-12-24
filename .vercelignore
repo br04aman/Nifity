@@ -1,0 +1,34 @@
+# Files excluded from the Vercel deployment bundle.
+
+# --- Virtual environments & caches (reinstalled from requirements.txt at build) ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# --- Version control ---
+.git
+.git/
+.git/**
+**/.git/**
+
+# --- Generated artefacts not needed by the API ---
+reports/
+output/
+
+# --- Raw source data (the API reads the pre-built SQLite database) ---
+data/*.xlsx
+data/*.xls
+data/*.csv
+
+# --- Large documents ---
+docs/*.pdf
+
+# --- Local scratch files, logs and temp artefacts ---
+_*.py
+*.log
+*.tmp
+*.bak
